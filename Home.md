@@ -10,6 +10,7 @@ Response Body Format:
 
 ## /trips - POST
 Request Body format:
+```JSON
 {
     eventName: string,
     collectionTime: Date,
@@ -18,6 +19,7 @@ Request Body format:
     pickupLocation: location_id,
     dropoffLocation: location_id,
 }
+```
 Response Body Format:
 
 ## /trips/:id - GET
