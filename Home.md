@@ -12,12 +12,12 @@ Response Body Format:
 Request Body format:
 ```JSON
 {
-    eventName: string,
-    collectionTime: Date,
-    estimatedTravelTime: number,
-    capacity: number,
-    pickupLocation: location_id,
-    dropoffLocation: location_id,
+    "eventName" : string,
+    "collectionTime" : Date,
+    "estimatedTravelTime" : number,
+    "capacity" : number,
+    "pickupLocation" : location_id,
+    "dropoffLocation" : location_id,
 }
 ```
 Response Body Format:
