@@ -10,6 +10,7 @@ Response Body Format:
 
 ## /trips - POST
 Request Body format:
+
 ```JSON
 {
     "eventName" : string,
@@ -20,13 +21,20 @@ Request Body format:
     "dropoffLocation" : location_id,
 }
 ```
+
 Response Body Format:
+
 
 ## /trips/:id - GET
 
 Request Body format:
+
+
 N/A
+
+
 Response Body Format:
+
 
 ## /trips/:id - PUT
 
@@ -36,9 +44,17 @@ Response Body Format:
 
 ## /trips/:id – DELETE
 
-Request Body format:
+### Request Body format:
+
 N/A
-Response Body Format:
+
+### Response Body Format:
+
+N/A
+
+### Response code:
+ 
+204 No Content
 
 ## /users - GET
 
@@ -66,9 +82,18 @@ Response Body Format:
 
 ## /users/:id – DELETE
 
-Request Body format:
+### Request Body format:
+
 N/A
-Response Body Format:
+
+### Response Body Format:
+
+N/A
+
+### Response code:
+ 
+204 No Content
+
 
 ## /trips/reservations - GET
 
@@ -120,6 +145,15 @@ Response Body Format:
 
 ## /location:id – DELETE
 
-Request Body format:
+### Request Body format:
+
 N/A
-Response Body Format:
+
+### Response Body Format:
+
+N/A
+
+### Response code:
+ 
+204 No Content
+
