@@ -81,8 +81,11 @@ N/A
   ...
 ]
 ```
-### Response Status
+### Response code:
 200, OK
+
+### Validation / Authorisation
+Not implemented
 
 ## /users - POST
 
@@ -109,32 +112,79 @@ Response Body Format:
 	"__v": 0
 }
 ```
-## /users/:id - GET
+### Response code:
+201, Created
 
-Request Body format:
+### Validation / Authorisation
+Not implemented
+
+## /users/:id - GET
+### Request Body format:
 N/A
-Response Body Format:
+### Response Body Format:
+```JSON
+{
+	"_id": "65d2e730ff45cf961cc9786b",
+	"name": "Test Administrator",
+	"email": "admin@example.com",
+	"password": "admin1234",
+	"DOB": "1995-04-11T14:00:00.000Z",
+	"is_admin": true,
+	"reservations": [
+		"65d2e730ff45cf961cc9787e",
+		"65d2e730ff45cf961cc9787f",
+		"65d2e730ff45cf961cc97883"
+	],
+	"__v": 0
+}
+```
+### Response code:
+200, OK
+
+### Validation / Authorisation
+Not implemented
 
 ## /users/:id  - PUT
 
 Request Body format:
-N/A
+```JSON
+{
+	"name": "ChangedName", (Optional)
+	"email": "somethingelse@example.com.au", (Optional)
+	"is_admin": false (Optional)
+	"password": "another password" (Optional)
+	"DOB": "1990-04-11T00:00:00.000Z" (Optional)
+}
+```JSON
 Response Body Format:
+```JSON
+{
+	"_id": "65d341c3ddaa46fb534d276e",
+	"name": "ChangedName",
+	"email": "somethingelse@example.com.au",
+	"password": "another password",
+	"DOB": "1990-04-11T00:00:00.000Z",
+	"is_admin": false,
+	"reservations": [],
+	"__v": 0
+}
+```
+### Response code:
+200, OK
+
+### Validation / Authorisation
+Not implemented
 
 ## /users/:id – DELETE
 
 ### Request Body format:
-
 N/A
-
 ### Response Body Format:
-
 N/A
-
 ### Response code:
- 
 204 No Content
-
+### Validation / Authorisation
+Not implemented
 
 ## /services/reservations - GET
 
