@@ -2,13 +2,13 @@ Welcome to the T3A2B-Torch-Express-API wiki!
 
 # API Routes
 
-## /trips – GET
+## /services – GET
 Request Body format:
 N/A
 Response Body Format:
 
 
-## /trips - POST
+## /services- POST
 Request Body format:
 
 ```JSON
@@ -25,7 +25,7 @@ Request Body format:
 Response Body Format:
 
 
-## /trips/:id - GET
+## /services/:id - GET
 
 Request Body format:
 
@@ -36,13 +36,13 @@ N/A
 Response Body Format:
 
 
-## /trips/:id - PUT
+## /services/:id - PUT
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /trips/:id – DELETE
+## /services/:id – DELETE
 
 ### Request Body format:
 
@@ -61,6 +61,25 @@ N/A
 Request Body format:
 N/A
 Response Body Format:
+```JSON
+[
+  {
+    "_id": "65d2e730ff45cf961cc9786b",
+    "name": "Test Administrator",
+    "email": "admin@example.com",
+    "password": "admin1234",
+    "DOB": "1995-04-11T14:00:00.000Z",
+    "is_admin": true,
+    "reservations": [
+	"65d2e730ff45cf961cc9787e",
+	"65d2e730ff45cf961cc9787f",
+	"65d2e730ff45cf961cc97883"
+    ],
+    "__v": 0
+  },
+  ...
+]
+```
 
 ## /users - POST
 
@@ -95,25 +114,25 @@ N/A
 204 No Content
 
 
-## /trips/reservations - GET
+## /services/reservations - GET
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /trips/reservations - POST
+## /services/reservations - POST
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /trips/reservations/:id – GET
+## /services/reservations/:id – GET
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /trips/reservations/:id – POST
+## /services/reservations/:id – POST
 
 Request Body format:
 N/A
