@@ -155,7 +155,7 @@ Request Body format:
 	"password": "another password" (Optional)
 	"DOB": "1990-04-11T00:00:00.000Z" (Optional)
 }
-```JSON
+```
 Response Body Format:
 ```JSON
 {
