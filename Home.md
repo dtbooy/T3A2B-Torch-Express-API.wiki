@@ -58,9 +58,10 @@ N/A
 
 ## /users - GET
 
-Request Body format:
+### Request Body format:
 N/A
-Response Body Format:
+
+### Response Body Format:
 ```JSON
 [
   {
@@ -80,13 +81,34 @@ Response Body Format:
   ...
 ]
 ```
+### Response Status
+200, OK
 
 ## /users - POST
 
-Request Body format:
-N/A
+### Request Body format:
+```JSON
+{
+	"name": "Jeremy Coleson",
+	"email": "smellycat@example.com",
+	"password": "password",
+	"DOB": "1990-04-11",
+	"is_admin": false
+}
+```
 Response Body Format:
-
+```JSON
+{
+	"name": "Jeremy Coleson",
+	"email": "smellycat@example.com",
+	"password": "password",
+	"DOB": "1990-04-11T00:00:00.000Z",
+	"is_admin": false,
+	"reservations": [],
+	"_id": "65d344baf4c8c412cbe3c398",
+	"__v": 0
+}
+```
 ## /users/:id - GET
 
 Request Body format:
