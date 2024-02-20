@@ -186,19 +186,19 @@ N/A
 ### Validation / Authorisation
 Not implemented
 
-## /services/reservations - GET
+## /reservations - GET
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /services/reservations - POST
+## /reservations - POST
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /services/reservations/:id – GET
+## /reservations/:id – GET
 
 Request Body format:
 N/A
@@ -210,31 +210,45 @@ Request Body format:
 N/A
 Response Body Format:
 
-## /location - GET
+## /locations - GET
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /location - POST
+## /locations - POST
+
+Request Body format:
+```JSON
+{
+	"name": "Test Location",
+	"address": "Test Location",
+	"directions": "Test Location"
+}
+```
+Response Body Format:
+```JSON
+{
+	"name": "Test Location",
+	"address": "Test Location",
+	"directions": "Test Location",
+	"_id": "65d449a7e4d46703b642dd1e",
+	"__v": 0
+}
+```
+## /locations/:id - GET
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /location:id - GET
+## /locations/:id - PUT
 
 Request Body format:
 N/A
 Response Body Format:
 
-## /location:id - PUT
-
-Request Body format:
-N/A
-Response Body Format:
-
-## /location:id – DELETE
+## /locations/:id – DELETE
 
 ### Request Body format:
 
